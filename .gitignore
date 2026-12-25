@@ -1,0 +1,26 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.utmp/
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+# Local tooling and signing
+.mcp.json
+*.keystore
+*.jks
+*.apk
+*.aab
+*.orig~
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+# Large promo video sources
+/Docs/video/

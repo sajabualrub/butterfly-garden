@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Butterfly Garden collage</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Cairo:wght@700&display=block" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; }
+  body {
+    font-family: 'Fredoka', 'Segoe UI', sans-serif;
+    background: linear-gradient(180deg, #8ccdf0 0%, #bfe6f6 48%, #dff3e6 70%, #a9dc8f 100%);
+    position: relative;
+  }
+  /* soft lawn band */
+  .lawn { position: absolute; left: 0; right: 0; bottom: 0; height: 330px;
+    background: repeating-linear-gradient(180deg, #74c25f 0 34px, #6cb958 34px 68px);
+    border-top: 6px solid #559e4b; border-radius: 50% 50% 0 0 / 60px 60px 0 0; }
+  .flowers { position: absolute; left: 0; right: 0; bottom: 0; height: 190px;
+    background: url(flowerbed.png) repeat-x bottom left / auto 190px; }
+  .cloud { position: absolute; background: url(cloud.png) no-repeat center / contain; }
+
+  .left { position: absolute; left: 80px; top: 70px; width: 700px; }
+  .logo { width: 640px; display: block; margin-left: -10px; filter: drop-shadow(0 10px 18px rgba(40, 70, 40, .25)); }
+  .tagline { margin-top: 6px; font-size: 38px; font-weight: 600; color: #3d2f4a; line-height: 1.2; }
+  .tagline b { color: #e8467a; font-weight: 700; }
+  .features { margin-top: 30px; display: flex; flex-direction: column; gap: 16px; }
+  .feature { display: flex; align-items: center; gap: 18px; background: rgba(255, 250, 240, .92);
+    border-radius: 26px; padding: 12px 22px 12px 12px; box-shadow: 0 6px 0 rgba(60, 90, 50, .18), 0 10px 22px rgba(40, 60, 40, .12);
+    font-size: 27px; font-weight: 600; color: #4a3a55; width: fit-content; }
+  .badge { width: 62px; height: 62px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    box-shadow: inset 0 -5px 0 rgba(0, 0, 0, .18); flex: none; }
+  .badge img { width: 40px; height: 40px; }
+  .gem-badge { background: #fff; box-shadow: inset 0 -5px 0 rgba(0,0,0,.08); }
+  .gem-badge img { width: 48px; height: 48px; }
+  .tech { margin-top: 22px; font-size: 24px; font-weight: 700; color: #fff; letter-spacing: .5px; width: fit-content;
+    background: #3f8f45; padding: 8px 22px; border-radius: 20px; box-shadow: 0 5px 0 #2b6431; }
+
+  .soon-left { top: 110px; text-align: center; width: 680px; }
+  .soon-left .logo { margin: 0 auto; width: 660px; }
+  .soon { display: inline-block; margin-top: 34px; padding: 18px 54px 22px; border-radius: 40px;
+    background: linear-gradient(180deg, #ff86a8 0%, #e8467a 100%); color: #fff; font-size: 74px; font-weight: 700;
+    letter-spacing: 6px; box-shadow: 0 9px 0 #a8264f, 0 18px 30px rgba(120, 30, 60, .3);
+    text-shadow: 0 4px 0 rgba(120, 20, 50, .35); }
+  .platforms { margin-top: 30px; font-size: 46px; font-weight: 700; color: #3d2f4a; }
+  .platforms-ar { margin-top: 6px; font-size: 40px; font-weight: 700; color: #2f6b34; direction: rtl;
+    font-family: 'Cairo', 'Segoe UI', sans-serif; }
+  .phones { position: absolute; left: 790px; top: 0; width: 1130px; height: 1080px; }
+  .phone { position: absolute; background: #241d2b; padding: 11px; border-radius: 48px;
+    box-shadow: 0 30px 50px rgba(30, 50, 30, .35), 0 6px 0 #15111a, inset 0 0 0 2px #3c3346; }
+  .phone img { display: block; width: 100%; border-radius: 38px; }
+  .phone::before { content: ""; position: absolute; top: 20px; left: 50%; width: 70px; height: 9px; margin-left: -35px;
+    border-radius: 6px; background: #241d2b; z-index: 2; opacity: .85; }
+  .label { position: absolute; left: 50%; transform: translateX(-50%); bottom: -58px; white-space: nowrap;
+    background: #fffaf0; color: #4a3a55; font-size: 22px; font-weight: 700; padding: 6px 18px; border-radius: 18px;
+    box-shadow: 0 4px 0 rgba(60, 90, 50, .2); }
+</style>
+</head>
+<body>
+  <div class="cloud" style="left: 610px; top: 40px; width: 230px; height: 115px; opacity: .95"></div>
+  <div class="cloud" style="left: 1660px; top: 26px; width: 200px; height: 100px; opacity: .9"></div>
+  <div class="lawn"></div>
+  <div class="flowers"></div>
+
+  <div class="left soon-left">
+    <img class="logo" src="logo.png" alt="Butterfly Garden">
+    <div class="soon">COMING SOON</div>
+    <div class="platforms">on Google Play &amp; iOS</div>  </div>
+
+  <div class="phones">
+    <div class="phone" style="left: 10px;  top: 250px; width: 262px; transform: rotate(-8deg); z-index: 1"><img src="menu.png"></div>
+    <div class="phone" style="left: 250px; top: 120px; width: 318px; transform: rotate(-2.5deg); z-index: 3"><img src="gameplay.png"></div>
+    <div class="phone" style="left: 560px; top: 150px; width: 300px; transform: rotate(3deg); z-index: 2"><img src="complete.png"></div>
+    <div class="phone" style="left: 835px; top: 270px; width: 255px; transform: rotate(8deg); z-index: 1"><img src="collection.png"></div>
+  </div>
+</body>
+</html>

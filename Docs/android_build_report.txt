@@ -1,0 +1,7 @@
+Butterfly Garden Android build
+Result: Succeeded
+Output: C:\Users\(msi)\Documents\Unity\Butterfly\Builds\Android\ButterflyGarden.apk
+Size: 913.7 MB
+Duration: 451 s
+Errors: 0, warnings: 0
+Settings: id=com.butterflygarden.puzzle name=Butterfly Garden version=1.0.0 (1) minSdk=AndroidApiLevel25 targetSdk=AndroidApiLevel35 backend=IL2CPP arch=ARMv7, ARM64 orientation=Portrait forceInternet=False forceSDCard=False graphics=Vulkan,OpenGLES3 activeTarget=Android

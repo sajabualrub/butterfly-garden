@@ -1,0 +1,32 @@
+{
+    "levelReward": 10,
+    "milestone10Bonus": 25,
+    "milestone50Bonus": 100,
+    "challengeBonus": 30,
+    "dailyChallengeReward": 40,
+
+    "hintCost": 25,
+    "revealCost": 50,
+    "clearStoneCost": 40,
+    "assistCost": 60,
+    "undoCost": 10,
+    "freeUndosPerLevel": 3,
+
+    "starterGems": 50,
+    "starterHints": 3,
+    "starterReveals": 2,
+    "starterClearStones": 1,
+    "starterAssists": 2,
+
+    "maxTransactionHistory": 200,
+
+    "dailyRewards": [
+        { "gems": 20, "booster": -1, "boosterAmount": 0, "cosmetic": false },
+        { "gems": 25, "booster": 0, "boosterAmount": 1, "cosmetic": false },
+        { "gems": 35, "booster": -1, "boosterAmount": 0, "cosmetic": false },
+        { "gems": 40, "booster": 1, "boosterAmount": 1, "cosmetic": false },
+        { "gems": 50, "booster": -1, "boosterAmount": 0, "cosmetic": true },
+        { "gems": 60, "booster": 2, "boosterAmount": 1, "cosmetic": false },
+        { "gems": 100, "booster": 3, "boosterAmount": 1, "cosmetic": false }
+    ]
+}

@@ -1,0 +1,11 @@
+Editor play-mode sample while auto-playing levels 200-201 (desktop CPU; not a phone):
+frames sampled: 594, avg 16.66 ms, worst 22.5 ms
+GC gen0 collections during sample: 0
+managed heap grew 1388 KB over the sample (~2369 B/frame)
+mono used: 1176.8 MB, total allocated: 471.4 MB
+textures loaded: 2, 3.0 MB
+sprite renderers: 620
+
+Level 200 'Whispering Glade Challenge' 7x9 butterflies=16 moves=16 undos=0 hints=0 reveals=0 assists=0 stones=0 stars=3 gems+=195 time=14.7s
+Level 201 'Misty Lawn' 7x9 butterflies=13 moves=13 undos=0 hints=0 reveals=0 assists=0 stones=0 stars=3 gems+=10 time=13.2s
+Gems at end: 255, failures: 0

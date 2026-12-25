@@ -1,0 +1,19 @@
+{
+    "name": "ButterflyGarden.Editor",
+    "rootNamespace": "ButterflyGarden.EditorTools",
+    "references": [
+        "ButterflyGarden.Core",
+        "ButterflyGarden.Game"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
